@@ -53,7 +53,7 @@ Publish the contents of `dist`, not the repository or the reference images.
 
 `public/_redirects` issues permanent redirects for `/about` and `/showcase`, then serves `index.html` as the SPA fallback. The application also handles the legacy redirects, so local development behaves consistently. Static assets are served directly by Cloudflare Pages.
 
-Local blog routes remain guarded in the router. `site.blog.enabled` controls their visibility and sitemap inclusion; the build does not permanently redirect them at the hosting layer, allowing the feature to be restored with one switch and a rebuild.
+Local blog routes remain guarded in the router. `site.blog.enabled` controls visibility, sitemap inclusion and whether the Vite build includes the Markdown. Keep confidential drafts and images out of a public Git repository and out of `public/`.
 
 For another static host, configure the same SPA fallback. GitHub Pages needs an additional 404-based SPA routing solution; one is not included in this personal-site repository. Do not use the old deployment guide’s repository-rename advice.
 

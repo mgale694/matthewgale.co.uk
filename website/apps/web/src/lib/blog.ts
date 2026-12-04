@@ -108,17 +108,15 @@ export function groupPostsByDate(
   return grouped;
 }
 
-// Read all markdown files using Vite's glob import
-const modules = {
-  // ...import.meta.glob('/src/content/blog/*.md', {
-  //   query: '?raw',
-  //   import: 'default',
-  // }),
-  ...import.meta.glob("/src/content/blog/*/*.md", {
-    query: "?raw",
-    import: "default",
-  }),
-} as Record<string, () => Promise<string>>;
+declare const __PUBLISH_BLOG__: boolean;
+
+// Vite replaces the flag before bundling, so disabled posts produce no assets.
+const modules = __PUBLISH_BLOG__
+  ? import.meta.glob<string>("/src/content/blog/*/*.md", {
+      query: "?raw",
+      import: "default",
+    })
+  : {};
 
 let blogPosts: BlogPost[] = [];
 let blogPostsLoaded = false;

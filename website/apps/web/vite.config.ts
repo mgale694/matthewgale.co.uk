@@ -3,9 +3,11 @@ import { tanstackRouter } from "@tanstack/router-plugin/vite";
 import react from "@vitejs/plugin-react";
 import path from "node:path";
 import { defineConfig } from "vite";
+import { site } from "./src/content/site";
 
 export default defineConfig({
   base: "/", // Always use root path for Cloudflare Pages
+  define: { __PUBLISH_BLOG__: JSON.stringify(site.blog.enabled) },
   plugins: [
     tailwindcss(),
     tanstackRouter({ autoCodeSplitting: true }),
@@ -60,7 +62,6 @@ export default defineConfig({
   // Optimize dev server
   server: {
     open: false,
-    host: true,
   },
   // Enable experimental features for better performance
   esbuild: {
