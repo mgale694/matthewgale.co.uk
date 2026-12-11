@@ -32,41 +32,30 @@ export const experience = [
     period: "2021 – Present",
     title: "Quantitative developer",
     description:
-      "Building financial models and the software that puts them to work.",
+      "Lead technical design for credit risk software, support around 40 financial models and mentor junior engineers.",
     details: [
-      "Develop Python credit and risk models as APIs with FastAPI and Pydantic.",
-      "Modernise legacy R, Excel and MATLAB systems using Python, Azure and CI/CD.",
-      "Build reusable tools for portfolio analysis, backtesting and asynchronous model execution.",
-      "Create React and TypeScript interfaces for financial analysis, supported by containerised applications and automated data pipelines.",
-      "Pioneered and built a FastMCP server that connects model context, data schemas, APIs, parameters, macroeconomic sources and coding workflows across the risk ecosystem, reducing prompt-token usage and repeated context assembly.",
+      "Moved legacy models to Python APIs on Azure, cutting infrastructure costs by about 75%.",
+      "Co-developed Python libraries for backtesting and built a React portal for comparing portfolios and analysing expected credit losses.",
+      "Built an asynchronous model engine so researchers could rerun credit loss calculations with different assumptions and compare the results.",
+      "Built model monitoring pipelines with Databricks and PySpark. Helped cut data quality checks from about a day to 20 minutes.",
+      "Automated thousands of model regression tests and tracked model and parameter versions so results could be reproduced for audit.",
+      "Built a Model Context Protocol (MCP) server that gives AI assistants permission-controlled access to financial data and engineering tools.",
     ],
   },
   {
     period: "2020 – 2021",
     title: "Technology graduate",
-    description: "Data pipelines, validation and quantitative infrastructure.",
-    details: [
-      "Developed pipelines and auditing processes to collate, validate and distribute datasets.",
-      "Maintained quantitative data infrastructure supporting risk and analytics research.",
-    ],
+    description: "Built checks and reporting pipelines for external data providers and analysed loan default and recovery data for credit risk research.",
   },
   {
     period: "2020",
     title: "Data science secondment",
-    description: "Research into privacy-preserving machine learning.",
-    details: [
-      "Explored differential privacy and homomorphic encryption with Python, PyTorch and TensorFlow Privacy.",
-      "Researched open-source tools and shared findings with technical and non-technical audiences.",
-    ],
+    description: "Prototyped differential privacy and homomorphic encryption techniques in Python and presented their potential uses to senior leaders.",
   },
   {
     period: "2019",
     title: "Assurance summer internship",
-    description: "Financial analysis and client delivery at PwC.",
-    details: [
-      "Analysed financial information for FTSE 100 clients, including intercompany accounts and revenue.",
-      "Managed client conversations around sales and purchase evidence while supporting the wider assurance team.",
-    ],
+    description: "Reviewed revenue and intercompany accounts for listed companies and worked directly with clients to verify sales and purchases.",
   },
 ];
 

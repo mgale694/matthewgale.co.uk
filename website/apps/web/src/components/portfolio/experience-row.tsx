@@ -11,11 +11,13 @@ export function ExperienceRow({
       <div>
         <h4>{entry.title}</h4>
         <p>{entry.description}</p>
-        <ul>
-          {entry.details.map((detail) => (
-            <li key={detail}>{detail}</li>
-          ))}
-        </ul>
+        {entry.details && (
+          <ul>
+            {entry.details.map((detail) => (
+              <li key={detail}>{detail}</li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );

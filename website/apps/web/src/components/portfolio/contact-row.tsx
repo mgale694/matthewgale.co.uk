@@ -6,9 +6,17 @@ export function ContactRow({
   value,
 }: {
   label: string;
-  href: string;
+  href?: string;
   value?: string;
 }) {
+  const content = (
+    <>
+      <span className="contact-row__label">{label}</span>
+      {value && <span className="contact-row__value">{value}</span>}
+    </>
+  );
+  if (!href) return <div className="contact-row">{content}</div>;
+
   const external = /^https?:\/\//.test(href);
   return (
     <a
@@ -16,8 +24,7 @@ export function ContactRow({
       href={href}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
-      <span className="contact-row__label">{label}</span>
-      {value && <span className="contact-row__value">{value}</span>}
+      {content}
       <Icon name="external" size={26} />
     </a>
   );

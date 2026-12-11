@@ -3,7 +3,6 @@ import { Section, SectionLabel, Divider } from "./section";
 import { Eyebrow } from "./typography";
 import { ScrollHeading } from "./scroll-heading";
 import { ContactRow } from "./contact-row";
-import { CopyEmail } from "./copy-email";
 import { MarketField } from "./market-field";
 import { Reveal } from "./reveal";
 
@@ -41,16 +40,11 @@ export function ContactSection({ paused }: { paused: boolean }) {
         <Reveal className="contact__links">
           <Eyebrow>Get in touch</Eyebrow>
           <div className="contact__rows">
-            <ContactRow
-              label="Email"
-              value={site.email}
-              href={`mailto:${site.email}`}
-            />
+            <ContactRow label="Email" value={site.email} />
             <ContactRow label="LinkedIn" href={site.linkedin} />
             <ContactRow label="GitHub" href={site.github} />
             <ContactRow label="Photography" href={site.photography} />
           </div>
-          <CopyEmail email={site.email} />
           <div className="contact__location">
             <Eyebrow>
               London, UK

@@ -995,27 +995,11 @@ details > summary:hover .disclosure-icon {
   grid-column: 3;
   transition: transform 200ms ease;
 }
-.contact-row:hover {
+a.contact-row:hover {
   color: var(--accent-text);
 }
 .contact-row:hover svg {
   transform: translate(3px, -3px);
-}
-.copy-email {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  flex-wrap: wrap;
-  padding-top: 7px;
-  min-height: 58px;
-}
-.copy-email .text-link {
-  color: var(--subtle);
-  font-size: 9px;
-  gap: 7px;
-}
-.copy-email [role="status"] {
-  font: 10px/1.5 var(--font-mono);
 }
 .contact__location {
   margin: 30px 0 0;
