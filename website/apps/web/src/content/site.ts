@@ -12,7 +12,7 @@ export const site = {
   photography: "https://mattgale-photography.pages.dev",
   blog: {
     enabled: false,
-    externalUrl: "https://atlas-website-6cn.pages.dev/research/",
+    externalUrl: "https://atlas-signals.co.uk/research/",
   },
 };
 

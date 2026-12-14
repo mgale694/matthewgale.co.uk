@@ -60,7 +60,8 @@ export function AboutSection({ paused }: { paused: boolean }) {
         <div className="about__aside">
           <p>
             Mathematics by background.
-            <br />Problem solver by instinct.
+            <br />
+            Problem solver by nature.
           </p>
           <TextLink href={site.photography}>
             Away from the screen, I shoot film
