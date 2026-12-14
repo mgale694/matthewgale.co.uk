@@ -38,7 +38,7 @@ export function WorkSection({ paused = false }: { paused?: boolean }) {
             ))}
         </div>
       </div>
-      {writing && (
+      {/* {writing && (
         <div className="writing-note">
           <div>
             <Eyebrow>Market research</Eyebrow>
@@ -46,7 +46,7 @@ export function WorkSection({ paused = false }: { paused?: boolean }) {
           </div>
           <TextLink href={writing}>Read my writing at Atlas</TextLink>
         </div>
-      )}
+      )} */}
     </Section>
   );
 }
